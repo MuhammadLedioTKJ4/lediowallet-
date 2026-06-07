@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ledio Wallet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+  💳 LEDIO WALLET
+</div>
+
+<div class="balance">
+  <p>Saldo Anda</p>
+  <h1>Rp <span id="saldo">0</span></h1>
+</div>
+
+<div class="card">
+  <h3>Top Up</h3>
+  <input type="number" id="topup" placeholder="Masukkan nominal">
+  <button onclick="topUp()">Top Up</button>
+</div>
+
+<div class="card">
+  <h3>Transfer</h3>
+  <input type="text" id="nama" placeholder="Nama penerima">
+  <input type="number" id="transfer" placeholder="Nominal">
+  <button onclick="transfer()">Kirim</button>
+</div>
+
+<div class="menu">
+  <button onclick="fitur('Pulsa')">Pulsa</button>
+  <button onclick="fitur('Listrik')">Listrik</button>
+  <button onclick="fitur('QRIS')">QRIS</button>
+  <button onclick="fitur('Game')">Game</button>
+  <button onclick="fitur('Internet')">Internet</button>
+  <button onclick="fitur('Bank')">Bank</button>
+</div>
+
+<div class="card">
+  <h3>Riwayat Transaksi</h3>
+  <div id="history"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
